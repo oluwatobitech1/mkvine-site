@@ -1,0 +1,55 @@
+// Published articles. Each article has a cover picture: save it as public/insights/<slug>/cover.png
+export type Post = { slug: string; title: string; excerpt: string; date: string; category: string; readingMinutes: number; body: string[] };
+export const posts: Post[] = [
+  {
+    slug: "how-to-brief-a-design-agency",
+    title: "How to brief a design agency: what to prepare before your first call",
+    excerpt: "A clear brief saves revisions, protects your budget and gets a better result. Here is what to prepare before you speak to a designer.",
+    date: "16 December 2026",
+    category: "Planning",
+    readingMinutes: 4,
+    body: [
+      "The quality of a design project is shaped long before the first sketch. A clear brief saves rounds of revisions, keeps the budget under control and gives the designer something solid to measure ideas against. It does not need to be long. It needs to be specific.",
+      "Start with the business, not the design. Explain what you do, who you do it for and what makes you different from the alternatives your customers consider. A paragraph in plain language is more useful than a page of slogans.",
+      "Describe the problem you want solved. “We need a new logo” is a request; “customers think we are a small local firm when we now work nationally” is a problem. The second gives the designer a direction and gives you a way to judge whether the result works.",
+      "Be clear about your audience. Who are the people you most want to reach, what do they care about and where will they meet your brand? A design that speaks to busy procurement managers will look different from one aimed at students on social media.",
+      "Share what you like and what you don’t. Links to brands, websites or packaging you admire, and a few you dislike, are worth more than words such as “modern” or “clean”, which mean different things to different people. Say what you like about each example.",
+      "List the deliverables and the practical limits: what needs to be produced, where it will be used, the deadline, the budget range and who will approve the work. Naming one decision-maker early avoids late changes when someone new joins the conversation.",
+      "Finally, gather what already exists: current logos, brand colours, photography, copy and any files from previous designers. Our Start a Project form walks you through each of these points, so if you are ready, it is a good place to begin.",
+    ],
+  },
+  {
+    slug: "website-or-web-app",
+    title: "Website or web app? How to tell which one your business needs",
+    excerpt: "A marketing website and a web application solve different problems. A simple test to work out which one you need, and what it means for budget and timeline.",
+    date: "16 December 2026",
+    category: "Web",
+    readingMinutes: 4,
+    body: [
+      "“We need a website” and “we need an app” often describe the same goal: helping customers find you, trust you and take action online. But a marketing website and a web application are different products, with different costs, timelines and upkeep. Knowing which one you are asking for makes the first conversation with any developer far more productive.",
+      "A website is mostly about information. It explains who you are, what you offer and how to get in touch. Its pages are largely the same for every visitor: a home page, services, a portfolio, a contact form. Success is measured in enquiries, calls and sales, and the work is weighted towards content, design and search visibility.",
+      "A web application is mostly about tasks. Visitors sign in and do something: book an appointment, track a delivery, manage an account, run a report. What each person sees depends on who they are and the data behind them. That means user accounts, a database, permissions and security, and usually far more testing.",
+      "A quick test helps. If most people will read and then contact you, you need a website. If people need to log in, save information or come back to finish a process, you are describing an application. Many businesses need both: a public website that explains the service and an application behind it that customers use once they have signed up.",
+      "Budget and timeline follow from that choice. A well-built website can usually be planned, designed and launched in a matter of weeks. An application needs its features defined first, then built and tested in stages, and it keeps needing care after launch as users ask for changes and security updates arrive.",
+      "It is also fine to start small. A clear website with a quote form or booking request can prove demand before you invest in a full system. When the manual work behind those requests starts to slow you down, that is often the right moment to turn the process into an application.",
+      "If you are not sure which you need, write down the three things you want a visitor to be able to do. That list tells us most of what we need to know. Start a project with us and we will help you choose the right scope before anything is built.",
+    ],
+  },
+  {
+    slug: "what-a-brand-identity-includes",
+    title: "What a brand identity includes (and why a logo is only the start)",
+    excerpt: "A logo is one piece of a larger system. Here is what a complete brand identity covers and how each part helps your business look consistent.",
+    date: "3 December 2026",
+    category: "Branding",
+    readingMinutes: 4,
+    body: [
+      "When people ask for a brand, they often mean a logo. A logo matters, but on its own it does not tell customers who you are or how to recognise you across a website, a social post and a printed card. A brand identity is the wider system that does that job.",
+      "It starts with research. Before anything is drawn, it helps to understand the business, the audience and the market the brand will sit in. This stage decides the direction, so the later design choices have a reason behind them instead of being a matter of taste.",
+      "Next comes the logo itself, and usually more than one version of it. A primary logo, a secondary or stacked version and a simple symbol each have a place: the symbol suits a social profile picture, the full logo suits a letterhead. A good logo is also built on a grid, so its proportions stay correct at any size.",
+      "Colour and typography follow. A defined palette and a small set of typefaces with a clear hierarchy are what make separate pieces of work feel like they come from the same business. Without them, every new design starts from zero and drifts a little further from the last one.",
+      "Rules keep it all together. Clear space, minimum size and examples of correct and incorrect use mean that anyone who handles your brand, whether a printer, a developer or a new team member, can apply it properly without having to ask.",
+      "Finally, the identity is shown in use: stationery, social media graphics, signage, packaging or screens, depending on the business. Seeing the system applied is the best test of whether it works, and it gives you ready examples to build from.",
+      "If you are planning a new brand or refreshing an existing one, a useful first step is to list where your brand will actually appear, such as your website, product, invoices and social channels. That list shapes what the identity needs to cover. If you would like to talk it through, start a project with us and we will help you scope it.",
+    ],
+  },
+];
